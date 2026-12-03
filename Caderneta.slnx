@@ -3,4 +3,9 @@
   <Project Path="Caderneta.Application/Caderneta.Application.csproj" />
   <Project Path="Caderneta.Domain/Caderneta.Domain.csproj" />
   <Project Path="Caderneta.Infrastructure/Caderneta.Infrastructure.csproj" />
+  <Folder Name="/tests/">
+    <Project Path="tests/Caderneta.Domain.Tests/Caderneta.Domain.Tests.csproj" />
+    <Project Path="tests/Caderneta.Application.Tests/Caderneta.Application.Tests.csproj" />
+    <Project Path="tests/Caderneta.Infrastructure.Tests/Caderneta.Infrastructure.Tests.csproj" />
+  </Folder>
 </Solution>
