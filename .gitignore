@@ -1,0 +1,17 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Docker volumes data (if ever mounted as bind mount)
+docker/data/
+
+
+# JetBrains IDEs
+.idea/

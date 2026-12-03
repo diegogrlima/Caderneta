@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Caderneta.Api/Caderneta.Api.csproj" />
+  <Project Path="Caderneta.Application/Caderneta.Application.csproj" />
+  <Project Path="Caderneta.Domain/Caderneta.Domain.csproj" />
+  <Project Path="Caderneta.Infrastructure/Caderneta.Infrastructure.csproj" />
+</Solution>
