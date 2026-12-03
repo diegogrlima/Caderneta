@@ -1,7 +1,13 @@
+using Caderneta.Infrastructure;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
+// Add DbContext service
+builder.Services.AddInfrastructure(builder.Configuration);
+
+// Add  controller service
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
