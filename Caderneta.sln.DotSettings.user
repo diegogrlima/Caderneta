@@ -1,0 +1,21 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=58c56b00_002Df81e_002D48fd_002Da74f_002Dc8e84271fcf4/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" Name="Continuous Testing" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;Solution /&gt;&#xD;
+&lt;/SessionState&gt;</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=b94fd38d_002D4829_002D429a_002D92d7_002D73e01a755b68/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="Should_CreateCustomer_When_DataIsValid" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;&#xD;
+  &lt;TestAncestor&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_CreateCustomer_When_DataIsValid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_CreateCustomer_When_CpfIsNull&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_SetFullName_When_NameIsValid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_ThrowArgumentException_When_FullNameIsInvalid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_SetPhoneNumber_When_PhoneNumberIsValid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_ThrowArgumentException_When_PhoneNumberIsEmpty&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_ThrowArgumentException_When_PhoneNumberIsInvalid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_SetCpf_When_CpfIsValid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_SetCpfToNull_When_CpfIsNull&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_ThrowArgumentException_When_CpfIsInvalid&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_ThrowArgumentException_When_LimitCreditsIsNegative&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_Activate_Entity&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::EA10B03E-84A5-A105-9B61-63436402993A::net10.0::Caderneta.Domain.Tests.Entities.CustomerTest.Should_Deactivate_Entity&lt;/TestId&gt;&#xD;
+  &lt;/TestAncestor&gt;&#xD;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
